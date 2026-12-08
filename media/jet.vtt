@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00.150 --> 00:02.359
+This is the Blender liquid domain.
+
+00:02.359 --> 00:04.892
+The wire box marks the simulated space.
+
+00:04.892 --> 00:07.750
+The little cylinder at the top is the inlet.
+
+00:08.150 --> 00:10.658
+The bottle model supplies the inlet speed.
+
+00:10.658 --> 00:17.167
+This local fluid bake uses a constant effective viscosity to follow the ketchup from the outlet to the floor.
+
+00:17.567 --> 00:19.987
+Play the two surface bakes together.
+
+00:19.987 --> 00:22.811
+The progressive metering lid starts first.
+
+00:22.811 --> 00:26.375
+Once the snap slit opens, its flow rate rises faster.
+
+00:26.775 --> 00:35.583
+In the first hundred milliseconds of each flow, the model gives four point two five milliliters for the snap slit and zero point five eight for the combined lid.
